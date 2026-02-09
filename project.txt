@@ -73,19 +73,6 @@
 "subtype":"button"
 }
 ,
-"question":{
-"interactionId":"4053",
-"quizId":-1,
-"text":"",
-"type":"graded",
-"interactionType":"choice",
-"score":{
-"weight":1,
-"penalty":0
-}
-
-}
-,
 "textData":{
 }
 
@@ -190,19 +177,6 @@
 "roles":{
 "click":{
 "subtype":"button"
-}
-,
-"question":{
-"interactionId":"4217",
-"quizId":-1,
-"text":"",
-"type":"graded",
-"interactionType":"choice",
-"score":{
-"weight":1,
-"penalty":0
-}
-
 }
 ,
 "textData":{
@@ -312,7 +286,6 @@
 }
 ,
 "question":{
-"interactionId":"4135",
 "quizId":-1,
 "text":"",
 "type":"graded",
@@ -393,7 +366,7 @@
 {
 "id":"Slide4008",
 "class":"Normal Slide",
-"instance":"Blank 1",
+"instance":"Instructions",
 "thumbnail":"",
 "children":[],
 "roles":{
@@ -520,7 +493,7 @@
 "roles":{
 "click":{
 "subtype":"button",
-"question":"Slide526q4"
+"question":"Slide526q0"
 }
 ,
 "textData":{
@@ -706,7 +679,7 @@
 "type":"graded",
 "interactionType":"choice",
 "ramdomized":false,
-"correctAnswers":[],
+"correctAnswers":["si706"],
 "score":{
 "weight":10,
 "penalty":0
@@ -1288,7 +1261,7 @@
 "type":"graded",
 "interactionType":"choice",
 "ramdomized":false,
-"correctAnswers":[],
+"correctAnswers":["si2822"],
 "score":{
 "weight":10,
 "penalty":0
@@ -1562,7 +1535,7 @@
 "type":"graded",
 "interactionType":"choice",
 "ramdomized":false,
-"correctAnswers":[],
+"correctAnswers":["si3102"],
 "score":{
 "weight":10,
 "penalty":0
@@ -1836,7 +1809,7 @@
 "type":"graded",
 "interactionType":"choice",
 "ramdomized":false,
-"correctAnswers":[],
+"correctAnswers":["si3374"],
 "score":{
 "weight":10,
 "penalty":0
@@ -1885,6 +1858,19 @@
 "roles":{
 "click":{
 "subtype":"button"
+}
+,
+"question":{
+"interactionId":"3637",
+"quizId":-1,
+"text":"",
+"type":"graded",
+"interactionType":"choice",
+"score":{
+"weight":1,
+"penalty":0
+}
+
 }
 ,
 "textData":{
@@ -2783,9 +2769,9 @@
 
 },
 {
-"id":"tracking_attempts",
+"id":"tracking attempts",
 "class":"project",
-"title":"tracking_attempts",
+"title":"tracking attempts",
 "children":["Slide4008","Slide526","Slide2099","Slide2959","Slide3239","Slide3519","Slide1538","Slide792"],
 "roles":{
 "quiz":{
@@ -2793,10 +2779,10 @@
 "branched":false,
 "submitAll":false,
 "review":true,
-"questions":["Slide2099q1","Slide2959q4","Slide3239q4","Slide3519q4","Slide526q4"],
+"questions":["Slide2099q1","Slide2959q2","Slide3239q3","Slide3519q4","Slide526q0"],
 "minScore":0,
 "maxScore":50,
-"passScore":40
+"passScore":26
 }
 
 }
@@ -2839,7 +2825,7 @@
 }
 ,"toc":[{
 "id":"Slide4008",
-"title":"Blank 1"
+"title":"Instructions"
 }
 ,{
 "id":"Slide526",
